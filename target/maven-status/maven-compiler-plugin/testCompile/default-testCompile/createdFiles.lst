@@ -1,0 +1,4 @@
+com\customer\service\controller\CustomerControllerTest.class
+com\customer\service\CustomerServiceApplicationTests.class
+com\customer\service\serivce\CustomerServiceTest.class
+com\customer\service\serivce\CustomerServiceIntegrationTest.class
